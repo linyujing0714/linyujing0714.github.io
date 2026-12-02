@@ -76,8 +76,9 @@ h2{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.15;lett
 <h1>Yujing Lin</h1>
 <div class="role"><b>Ph.D. Student in Communication</b> · School of Journalism and Communication, Tsinghua University</div>
 <div class="bio">
-<p>Yujing Lin is a second-year Ph.D. student in Communication at the School of Journalism and Communication, Tsinghua University, advised by Professor Jianbin Jin. Working at the intersection of science communication and human–AI interaction, she studies how people come to <em>understand, trust, and live with</em> emerging technologies. As AI increasingly enters everyday life as a social actor, she examines its influence on human cognition, behavior, and interpersonal relationships, as well as its potential to promote social well-being. Her current project investigates the role of AI chatbots in empowering patients to participate in medical consultations as a form of public engagement with science, and its implications for doctor–patient trust in China.</p>
-<p>She holds an M.A. in Communication from Tsinghua University, and a B.A. in Communication and a B.Econ. in Financial Technology from Renmin University of China. Her dual-degree training gave her a solid foundation in mathematics and statistics, which underpins the quantitative approach of her research.</p>
+<p>Yujing Lin is a second-year Ph.D. student in Communication at Tsinghua University’s School of Journalism and Communication in Beijing, China, where she is advised by Professor Jianbin Jin. Working at the intersection of science communication, human–AI interaction, and social inequality, she studies how people come to <em>understand, trust, and live with</em> emerging technologies.</p>
+<p>As AI increasingly enters everyday life — as a social actor people talk to, and as the producer of much of the media they read and watch — her current research asks what it does to the way people feel and think, and to the well-being that depends on both. On the emotional side, she studies whether AI’s tendency to agree with users helps them feel supported and how AI sycophancy shapes what they are willing to share. On the cognitive side, she examined whether and how generative AI search embedded in social media shapes which aspects of an issue users consider significant. In her current work on AI-generated micro-dramas, which are gaining popularity in China and around the world, she explores the social and psychological roots of accelerated viewing as a habitus and examines whether forms of verbal aggression, such as coercive commands and threats of revenge, recur in the dialogue and whether repeated exposure to them shapes viewers’ values.</p>
+<p>She earned her M.A. in Communication from Tsinghua University in 2025 and her B.A. in Communication and B.Econ. in Financial Technology from Renmin University of China in 2022. Her dual-degree training gave her a solid foundation in mathematics and statistics, which underpins the quantitative approach of her research. Her work has appeared in <i>Computers in Human Behavior</i> and several Chinese-language journals, and she received a Top Student Paper Award from AEJMC’s Mass Communication and Society Division for a sole-authored paper.</p>
 </div>
 </div>
 <div class="side">
@@ -124,6 +125,10 @@ h2{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.15;lett
 .s-wip{background:var(--pus);color:#7a6224}
 .s-proj{background:#efe9e4;color:var(--soft)}
 .rel{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.rp .sub+.sub{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.rp .sub p{font-size:14.5px;margin-bottom:14px}
+.rp .sub .rp-l{margin-bottom:8px}
+.rp .sub li:first-child{border-top:none;padding-top:4px}
 @media(max-width:820px){.rmap{grid-template-columns:1fr;padding:24px 20px}.rp{min-height:0}}
 </style>
 <div class="wrap">
@@ -159,12 +164,9 @@ h2{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.15;lett
 <text class="s" x="382" y="204" text-anchor="middle">Tech trust &amp;</text>
 <text class="s" x="382" y="221" text-anchor="middle">AI-mediated</text>
 <text class="s" x="382" y="238" text-anchor="middle">science</text>
-<text class="s" x="300" y="361" text-anchor="middle">AI sycophancy</text>
-<text class="s" x="300" y="378" text-anchor="middle">&amp; supportive</text>
-<text class="s" x="300" y="395" text-anchor="middle">communication</text>
-<text class="s" x="300" y="266" text-anchor="middle">AI chatbots &amp;</text>
-<text class="s" x="300" y="283" text-anchor="middle">patient</text>
-<text class="s" x="300" y="300" text-anchor="middle">participation</text>
+<text class="s" x="300" y="353" text-anchor="middle">AI companion</text>
+<text class="s" x="300" y="370" text-anchor="middle">&amp; AI-generated</text>
+<text class="s" x="300" y="387" text-anchor="middle">content</text>
 </svg>
 <div class="hint">Click a circle or an overlap to explore</div>
 <div class="chips" id="chips">
@@ -172,8 +174,7 @@ h2{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.15;lett
 <button class="chip" data-r="B"><span class="dots"><i class="d2"></i></span>Inequality &amp; well-being</button>
 <button class="chip" data-r="C"><span class="dots"><i class="d3"></i></span>New media &amp; tech</button>
 <button class="chip" data-r="AC"><span class="dots"><i class="d1"></i><i class="d3"></i></span>Tech trust &amp; AI-mediated science</button>
-<button class="chip" data-r="BC"><span class="dots"><i class="d2"></i><i class="d3"></i></span>AI sycophancy</button>
-<button class="chip" data-r="ABC"><span class="dots"><i class="d1"></i><i class="d2"></i><i class="d3"></i></span>Current project</button>
+<button class="chip" data-r="BC"><span class="dots"><i class="d2"></i><i class="d3"></i></span>AI companion &amp; AI-generated content</button>
 </div>
 </div>
 <div class="rp" id="rp" aria-live="polite"></div>
@@ -191,7 +192,7 @@ w:[[PJ,'National Public Science Competency Survey','China Science and Technology
 B:{k:'Direction',t:'Social Inequality &amp; Well&#8209;being',
 d:'I am interested in whether new technologies narrow or widen existing social gaps. My early work treated the shift to online classes during COVID-19 as a quasi-natural experiment and found that rural students were hit harder than their urban peers. To capture the digital divide at home, it measured the quality of each student’s learning device by the price and model of the phone used for online classes.',
 w:[[PJ,'Can a screen change one’s fate? Effects of online instruction on students’ academic performance during the COVID-19 pandemic','Undergraduate Research Fund, Renmin University of China, 2020–2021 · principal investigator · Advisor: Prof. Huihua Nie']],
-rel:['BC','ABC']},
+rel:['AC','BC']},
 C:{k:'Direction',t:'New Media &amp; Technology',
 d:'I am interested in the ways new media and technologies, from social media platforms to AI, shape self-expression and trust. My work in this area looks at why people fall silent on social media and how trust can be rebuilt after AI gets things wrong.',
 w:[[CF,'Close friends, closed voices: Examining the impact of social ties and face on one’s willingness to express on Chinese social media platforms','AEJMC 2024 · Top Student Paper Award, MCSD'],
@@ -201,23 +202,33 @@ d:'This overlap brings together two questions. One concerns the ways the public 
 w:[[P,'Trust begins at home: The role of psychological distance in trust transfer for emerging technology','Computers in Human Behavior, 2027'],
 [P,'Public and expert perceptions, expectations, and imaginaries of cutting-edge technologies: A case study of science communication on brain–computer interface','Research on Intelligent Communication, 2025 · in Chinese'],
 [R,'Agenda set by AI prior to agenda set by social media? Exploring second-level agenda-setting effects of AI-powered search in the hybrid media system','New Media &amp; Society · presented at ICA 2026']]},
-BC:{k:'Overlap',t:'AI Sycophancy &amp; Supportive Communication',
-d:'People increasingly turn to chatbots for comfort, and chatbots tend to agree with them. I examine whether this sycophancy helps or hinders emotional recovery, what makes AI support feel warm and sincere, and its effects on what people choose to disclose.',
+/* The centre of the diagram is intentionally empty for now.
+   To fill it later, add an ABC entry here and restore its chip and SVG label. */
+BC:{k:'Overlap',t:'AI Companion &amp; AI-Generated Content',
+d:'I am interested in how AI shapes two things at once: what people feel, and how they think. One line of work is emotional — AI sycophancy and what it means for social support. The other is cognitive — what AI-made entertainment does to how people watch and what they come to value. Both now operate at a scale at which they are likely to matter for public mental health.',
+blocks:[
+{l:'AI sycophancy &amp; social support',
+d:'People increasingly turn to chatbots for comfort, and chatbots tend to agree with them. I examine whether this sycophancy helps or hinders emotional recovery, what makes AI support feel warm and sincere, and how it changes what people are willing to disclose.',
 w:[[R,'Side with me and heal me: The roles of AI sycophancy, thinking visibility, warmth, and sincerity in supportive communication','Submitted to ICA 2027'],
 [R,'When AI chatbots agree and show their thinking: Relational mechanisms of self-disclosure and emotional well-being','Submitted to ICA 2027']]},
-ABC:{k:'Current project · all three directions',t:'AI Chatbots &amp; Patient Participation',
-d:'More and more patients consult AI chatbots before or after seeing a doctor. I treat this practice as a form of public engagement with science. The project examines social disparities in who benefits, the ways AI empowers patients to participate in medical consultations, and the implications for doctor–patient trust in China.',
-w:[[W,'Social disparities in how AI chatbots empower patient participation in health consultation','Ongoing project']]}
+{l:'AI micro-dramas: speed &amp; scripts',tag:'Emerging direction',
+d:'Vertical micro-dramas — one- to two-minute episodes built on revenge, rebirth, and domineering-CEO plots — now reach more than 800 million viewers in China, and more than nine in ten new titles are made with AI. I approach them through two questions.',
+d2:'The first is speed: most viewers watch at 1.5×–2× an already brisk default, and I want to understand acceleration as a habitus rather than a preference — a disposition learned from platforms that reward it and from a society that has itself sped up — and to trace the social and psychological roots of that disposition. The second is language: a narrow stock of lines recurs across the genre, commands that assert rank and threats that promise revenge in another life, and I annotate large corpora of dialogue for recurring patterns and themes, to ask what prolonged exposure to a narrow moral vocabulary does to how viewers talk about power, deservingness, and retaliation.',
+w:[[W,'Watching at 2×: accelerated viewing as habitus in Chinese micro-drama','In design'],
+[W,'Command and revenge: the moral vocabulary of micro-drama dialogue','In design · corpus and annotation scheme in development']]}
+]}
 };
-var NAME={A:'Science &amp; the public',B:'Inequality &amp; well-being',C:'New media &amp; tech',AC:'Tech trust &amp; AI-mediated science',BC:'AI sycophancy',ABC:'Current project'};
+var NAME={A:'Science &amp; the public',B:'Inequality &amp; well-being',C:'New media &amp; tech',AC:'Tech trust &amp; AI-mediated science',BC:'AI companion &amp; AI-generated content'};
 var CLS={};CLS[P]='s-pub';CLS[R]='s-rev';CLS[CF]='s-conf';CLS[W]='s-wip';CLS[PJ]='s-proj';
 function dots(k){return '<span class="dots">'+k.split('').map(function(c){return '<i class="d'+({A:1,B:2,C:3})[c]+'"></i>'}).join('')+'</span>';}
 var rp=document.getElementById('rp'),svg=document.getElementById('venn'),cur='';
 function shape(k,cls){if(!k)return '';var ex='ABC'.replace(new RegExp('['+k+']','g'),'');
 var s='<rect width="600" height="470" class="'+cls+'" mask="url(#m_'+ex+')"/>';
 k.split('').forEach(function(c){s='<g clip-path="url(#c'+c+')">'+s+'</g>'});return s;}
+function list(w){return '<ul>'+w.map(function(w){return '<li><span class="st '+CLS[w[0]]+'">'+w[0]+'</span><b>'+w[1]+'</b><span class="v">'+w[2]+'</span></li>'}).join('')+'</ul>';}
 function select(k){if(!D[k])return;cur=k;var x=D[k],h='<div class="rp-k">'+dots(k)+x.k+'</div><h3>'+x.t+'</h3><p>'+x.d+'</p>';
-if(x.w){h+='<div class="rp-l">Selected work</div><ul>'+x.w.map(function(w){return '<li><span class="st '+CLS[w[0]]+'">'+w[0]+'</span><b>'+w[1]+'</b><span class="v">'+w[2]+'</span></li>'}).join('')+'</ul>';}
+if(x.blocks){x.blocks.forEach(function(b){h+='<div class="sub"><div class="rp-l">'+b.l+(b.tag?' <span class="st s-rev" style="margin-left:6px;vertical-align:2px">'+b.tag+'</span>':'')+'</div><p>'+b.d+'</p>'+(b.d2?'<p>'+b.d2+'</p>':'')+(b.w?list(b.w):'')+'</div>';});}
+if(x.w){h+='<div class="rp-l">Selected work</div>'+list(x.w);}
 if(x.rel){h+='<div class="rp-l">Explore related work</div><div class="rel">'+x.rel.map(function(r){return '<button class="chip" data-r="'+r+'">'+dots(r)+NAME[r]+'</button>'}).join('')+'</div>';}
 rp.innerHTML=h;rp.classList.remove('anim');void rp.offsetWidth;rp.classList.add('anim');
 document.getElementById('hlS').innerHTML=shape(k,'hl-sel');
@@ -229,7 +240,7 @@ svg.addEventListener('click',function(e){var k=keyAt(e);if(k)select(k);});
 svg.addEventListener('mousemove',function(e){var k=keyAt(e);svg.style.cursor=k?'pointer':'default';document.getElementById('hlH').innerHTML=(k&&k!==cur)?shape(k,'hl-hov'):'';});
 svg.addEventListener('mouseleave',function(){document.getElementById('hlH').innerHTML='';});
 document.getElementById('research').addEventListener('click',function(e){var b=e.target.closest('.chip[data-r]');if(b)select(b.dataset.r);});
-select('ABC');
+select('BC');
 })();
 </script>
 <style>
@@ -318,9 +329,9 @@ select('ABC');
 <div class="ve">AEJMC Annual Conference, Mass Communication and Society Division · Philadelphia, United States</div>
 <div class="tags"><span class="tg aw">Top Student Paper Award</span><span class="tg c">New media &amp; tech</span></div></div></div>
 <div class="pub" data-k="wip"><div class="yr">Now<span class="st">In progress</span></div><div>
-<div class="ti">Social disparities in how AI chatbots empower patient participation in health consultation</div>
+<div class="ti">Speed and scripts: Accelerated viewing as habitus and recurring verbal aggression in AI-made micro-dramas</div>
 <div class="au">Ongoing project</div>
-<div class="tags"><span class="tg a">Public understanding</span><span class="tg b">Inequality &amp; well-being</span><span class="tg c">New media &amp; tech</span></div></div></div>
+<div class="tags"><span class="tg b">Inequality &amp; well-being</span><span class="tg c">New media &amp; tech</span></div></div></div>
 
 <div class="pub" data-k="wip"><div class="yr">Now<span class="st">In progress</span></div><div>
 <div class="ti">Beyond apology: Promise and explanation as machine-specific trust repair strategies for knowledge Q&amp;A AI</div>
@@ -356,24 +367,17 @@ footer .pills{justify-content:center}
 @media(max-width:820px){header,.map,.grid2{grid-template-columns:1fr}.cards{grid-template-columns:1fr}h1{font-size:52px}.side{order:-1;justify-self:center}.nav-in{flex-wrap:wrap;gap:6px 16px;padding:12px 20px}.brand{width:100%}.nav-in .nl{font-size:12px}.pub{grid-template-columns:1fr;gap:4px}}
 </style>
 <section class="panel" id="cv">
-<div class="sh"><span class="no">03</span><h2>Experience</h2><span class="rule"></span><span class="kw"><b>Project Leadership</b> <i>·</i> <b>Teaching</b> <i>·</i> <b>Academic Service</b> <i>·</i> <b>Academic Honors</b></span></div>
+<div class="sh"><span class="no">03</span><h2>Experience</h2><span class="rule"></span><span class="kw"><b>Project Leadership</b> <i>·</i> <b>Teaching</b> <i>·</i> <b>Academic Honors</b> <i>·</i> <b>Academic Service</b></span></div>
 <div class="grid2">
 <div class="box wide"><h3>Research Projects</h3>
 <div class="row"><span class="w">2025–26</span><span>National Public Science Competency Survey<small>Funder: China Science and Technology Museum · Primary project liaison and researcher: theoretical framework, measurement, data analysis, and writing</small></span></div>
 <div class="row"><span class="w">2021–24</span><span>Paradigm Shifts in Communication Research amid Emerging Digital Technologies<small>Funder: National Social Science Fund of China (Key Project) · Research team member; drafted the project completion report</small></span></div>
 <div class="row"><span class="w">2020–21</span><span>Can a Screen Change One's Fate? A Quasi-Experiment on Online Instruction and Urban–Rural Achievement Gaps<small>Funder: Undergraduate Research Fund, Renmin University of China · Project lead; used difference-in-differences to compare the effects of online instruction on urban and rural students' test scores, accounting for device quality</small></span></div>
 </div>
-<div class="box"><h3>Teaching</h3>
+<div class="box wide"><h3>Teaching</h3>
 <div class="row"><span class="w">Fall 2025</span><span>Communication Research Methods<small>Teaching Assistant, Tsinghua University · graduate</small></span></div>
 <div class="row"><span class="w">Spring 2024</span><span>Survey and Statistics in Media Studies<small>Teaching Assistant, Tsinghua University · undergraduate</small></span></div>
 <div class="row"><span class="w">Fall 2023</span><span>Communication Research Methods<small>Teaching Assistant, Tsinghua University · graduate</small></span></div>
-</div>
-<div class="box"><h3>Service</h3>
-<div class="row"><span class="w">2023–</span><span>Vice President, Graduate Student Association<small>School of Journalism and Communication, Tsinghua University</small></span></div>
-<div class="row"><span class="w">2024</span><span>Core Organizer, Doctoral Academic Forum in Journalism and Communication</span></div>
-<div class="row"><span class="w">2023</span><span>Moderator, Lunchtime Seminar Series</span></div>
-<div class="row"><span class="w">2023</span><span>Moderator, Graduate Academic Reading Program</span></div>
-<div class="row"><span class="w">2024–25</span><span>Research Assistant, Brain–Computer Interface Clinical Study<small>Biomedical Engineering Interdisciplinary Laboratory, Tsinghua University</small></span></div>
 </div>
 <div class="box wide"><h3>Honors</h3>
 <div class="grid2" style="gap:0 28px">
@@ -387,6 +391,13 @@ footer .pills{justify-content:center}
 <div class="row"><span class="w">2021</span><span>Best Paper Award (Media), National University Economics &amp; Finance Forum</span></div>
 <div class="row"><span class="w">2019</span><span>First Prize (Beijing), China Undergraduate Mathematical Contest in Modeling</span></div>
 </div></div>
+</div>
+<div class="box wide"><h3>Service</h3>
+<div class="row"><span class="w">2023–</span><span>Vice President, Graduate Student Association<small>School of Journalism and Communication, Tsinghua University</small></span></div>
+<div class="row"><span class="w">2024</span><span>Core Organizer, Doctoral Academic Forum in Journalism and Communication</span></div>
+<div class="row"><span class="w">2023</span><span>Moderator, Lunchtime Seminar Series</span></div>
+<div class="row"><span class="w">2023</span><span>Moderator, Graduate Academic Reading Program</span></div>
+<div class="row"><span class="w">2024–25</span><span>Research Assistant, Brain–Computer Interface Clinical Study<small>Biomedical Engineering Interdisciplinary Laboratory, Tsinghua University</small></span></div>
 </div>
 </div>
 </section>
@@ -420,12 +431,7 @@ footer .pills{justify-content:center}
 <div class="ab-t">
 <p>In 2020 the pandemic moved my classes online, along with everyone else’s in the country. Inspired by the economist Huihua Nie, my classmates and I began to see that sudden shift as a quasi-natural experiment. Everyone was attending class through whatever phone or computer they had at home, and those devices were not the same in cities and in villages. We compared how online teaching affected the test scores of urban and rural students, taking device quality into account.</p>
 <p>Looking back, that project showed me why I had chosen social science in the first place. I care about fairness, and especially about the gap between urban and rural China, a question that has stayed with me for a long time.</p>
-<p>Now I am trying to bring that concern together with two other things I care about: AI, and the science communication I have worked on with my advisor since my master’s. The project I am developing for my dissertation looks at how people use AI to ask health questions and get ready for a doctor’s visit. Who finds these tools useful, and when? Can they help patients speak up more in the consultation room? And do the answers change across communities with very different access to healthcare?</p>
-</div>
-<h3>The kind of scholar I hope to become</h3>
-<div class="ab-t">
-<p>The scholars I look up to have lived widely, care a great deal about their questions, and are willing to take risks. For me, research grows out of my own experience and the society I live in. In the end, it is a way of answering the questions life has put in front of me, and of caring for the part of the world I have actually touched.</p>
-<p>I work best at an even pace, and I don’t measure a year by how many papers came out of it. What I love most about this work is the time it gives me. I can slow down, try looking at a problem from angles I hadn’t considered, and learn a great deal from the people who thought about it before me. I hope to keep that patience, and to keep noticing the small things in ordinary life that I can’t quite explain. So far, those have been where my best questions started.</p>
+<p>That early project still shapes how I think about technology. I’m interested in why the same technology can come to mean very different things in different people’s lives. A chatbot’s ready agreement may be a rare source of encouragement for someone who is seldom heard. Part of the pleasure of a micro-drama may be seeing a character who has always been pushed around finally get to call the shots. What draws me to the study of technology and inequality is a question about life on the other side of the screen. When people keep coming back, what do they find there that is hard to come by elsewhere?</p>
 </div>
 </div>
 <div class="ab-life">
